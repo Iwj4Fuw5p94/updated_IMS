@@ -1,0 +1,29 @@
+/* You can add global styles to this file, and also import other style files */
+
+// html, body { height: 100%; }
+// body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+@import '@angular/material/theming';
+@include mat-core();
+
+$primary: mat-palette($mat-deep-purple, 700);
+$accent: mat-palette($mat-amber, A200);
+$warn: mat-palette($mat-red);
+$theme: mat-dark-theme($primary, $accent, $warn);
+@include angular-material-theme($theme);
+
+html, body {
+     height: 100%; margin: 0; font-family: 'Roboto', sans-serif; background: #121212; color: #fff; 
+    }
+a { color: #ffb300; text-decoration: none; }
+.full-width { width: 100%; margin-bottom: 16px; }
+.login-container { display: flex; justify-content: center; align-items: center; min-height: 100vh; background: linear-gradient(135deg, #1a1a2e, #16213e); }
+.login-card { max-width: 420px; width: 100%; padding: 32px; border-radius: 16px; box-shadow: 0 8px 32px rgba(0,0,0,0.5); }
+.container { padding: 24px; }
+.dashboard-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-bottom: 24px; }
+.kpi-card { background: #1e1e2e; border-radius: 12px; padding: 20px; text-align: center; transition: transform 0.2s; }
+.kpi-card:hover { transform: translateY(-4px); }
+.kpi-value { font-size: 2.5rem; font-weight: 700; color: #ffb300; }
+.kpi-label { font-size: 0.9rem; color: #aaa; margin-top: 8px; }
+.action-btn { margin: 8px; }
+.spacer { flex: 1 1 auto; }
+.status-chip { font-weight: 500; }
